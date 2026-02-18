@@ -42,7 +42,24 @@ The project is built on a **Microservices Architecture** using the **Google Onli
 ## 📸 Snapshots
 *(You can add screenshots of your Grafana Dashboards and Locust graphs here)*
 
-## 🔮 Future Improvements
-* Implementation of **Istio Service Mesh** for advanced traffic management.
-* Setting up **Alertmanager** to send notifications (Slack/Email) when thresholds are breached.
-* CI/CD pipeline integration using **Jenkins** or **GitHub Actions**.
+## 🗺️ Project Roadmap & Future Scope
+
+### Phase 1: Public Cloud Migration (In Progress) ☁️
+* **Objective:** Replicate the current private cloud (Baadal) setup on a major public cloud provider (**AWS/Azure**).
+* **Tasks:**
+    * Provision EKS (AWS) or AKS (Azure) clusters.
+    * Configure cloud-native load balancers (ALB/ELB) to replace metal, on-prem solutions.
+    * Benchmark performance differences between Private vs. Public cloud infrastructure.
+
+### Phase 2: Hybrid Cloud Orchestration 🌐
+* **Objective:** Establish a unified Hybrid Cloud environment connecting **Baadal (Private)** and **AWS (Public)**.
+* **Tasks:**
+    * Implement secure VPN/Direct Connect tunnels between on-premise and public cloud VPCs.
+    * Configure **Federated Kubernetes** to manage clusters across both environments.
+    * Test failover scenarios: shifting traffic from Private to Public cloud during simulated on-prem outages.
+
+### Phase 3: AI-Integrated Observability (AIOps) 🤖
+* **Objective:** Incorporate Artificial Intelligence to enhance load testing and monitoring analysis.
+* **Tasks:**
+    * **Intelligent Load Induction:** Replace static Locust scripts with **Reinforcement Learning (RL)** agents that mimic unpredictable, human-like navigation paths to stress-test edge cases.
+    * **Predictive Analytics:** Train ML models on Prometheus time-series data to predict resource exhaustion (CPU/Memory) *before* it happens, enabling proactive auto-scaling.
